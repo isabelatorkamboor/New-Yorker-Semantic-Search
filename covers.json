@@ -1,0 +1,187 @@
+[
+  {
+    "id": "cover-01",
+    "image": "covers/cover-01.jpg",
+    "date": "1960-02-27",
+    "artist": "",
+    "caption": "A room overtaken by a celebration",
+    "description": "A woman in a teal dress reclines in a chair in a room crowded with objects and signs of a celebration. Ribbons and streamers hang across the room, a blue balloon floats near the ceiling, and a table holds a cake or decorated display. The scene feels domestic, cluttered, and slightly chaotic, contrasting a relaxed figure with the surrounding mess.",
+    "themes": [
+      "domestic life",
+      "celebration",
+      "clutter",
+      "leisure",
+      "contrast"
+    ]
+  },
+  {
+    "id": "cover-02",
+    "image": "covers/cover-02.jpg",
+    "date": "1925-03-21",
+    "artist": "",
+    "caption": "Silhouettes beneath the New York skyline",
+    "description": "A simplified blue silhouette of the New York City skyline rises against a pale background. In the foreground, dark silhouettes of people and cats gather along a street or ledge, creating a graphic contrast between the city’s monumental buildings and the small figures below.",
+    "themes": [
+      "New York City",
+      "urban life",
+      "city skyline",
+      "silhouette",
+      "animals"
+    ]
+  },
+  {
+    "id": "cover-03",
+    "image": "covers/cover-03.jpg",
+    "date": "2020-11-30",
+    "artist": "",
+    "caption": "A family meal in a wooded clearing",
+    "description": "An overhead view shows a multigenerational group gathered around a long outdoor table for a meal in a leafy clearing. Plates and food cover the table, fallen leaves scatter across the ground, and animals—including a large blue bear-like figure at the edge—watch from the surrounding woods. The illustration blends family ritual, nature, and an unexpected proximity between people and wildlife.",
+    "themes": [
+      "family",
+      "food",
+      "community",
+      "nature",
+      "wildlife",
+      "gathering"
+    ]
+  },
+  {
+    "id": "cover-04",
+    "image": "covers/cover-04.jpg",
+    "date": "2026-07-06",
+    "artist": "",
+    "caption": "A figure shaped by a field of flowers",
+    "description": "A large pale-pink shape resembling a reclining human figure is formed within dense green vegetation filled with small flowers and insects. The composition uses negative space to make the figure emerge from the plants, connecting the human body with nature, biodiversity, and an immersive garden landscape.",
+    "themes": [
+      "nature",
+      "human body",
+      "biodiversity",
+      "plants",
+      "visual illusion"
+    ]
+  },
+  {
+    "id": "cover-05",
+    "image": "covers/cover-05.jpg",
+    "date": "2018-10-29",
+    "artist": "",
+    "caption": "A baker wraps a box in a pastry shop",
+    "description": "A baker wearing a red shirt stands behind a pastry-shop counter and carefully ties a ribbon around a box. Cakes, pastries, jars, framed pictures, and display trays fill the warm-toned shop. The image emphasizes craft, food, small-business work, care, and the rituals of presentation.",
+    "themes": [
+      "work",
+      "craftsmanship",
+      "food",
+      "small business",
+      "care",
+      "baking"
+    ]
+  },
+  {
+    "id": "cover-06",
+    "image": "covers/cover-06.jpg",
+    "date": "2020-12-07",
+    "artist": "",
+    "caption": "A quiet moment in a cluttered apartment",
+    "description": "A woman sits alone in a kitchen or dining area, holding a drink and looking at a phone. Books, dishes, packages, clothing, and other household items are scattered around the room, while cats appear nearby. The quiet indoor scene contrasts a moment of personal leisure with domestic clutter and the material traces of everyday life.",
+    "themes": [
+      "solitude",
+      "domestic life",
+      "technology",
+      "disorder",
+      "everyday life"
+    ]
+  },
+  {
+    "id": "cover-07",
+    "image": "covers/cover-07.jpg",
+    "date": "2025-10-06",
+    "artist": "",
+    "caption": "Parents and a child amid scattered toys",
+    "description": "Two adults sit on a couch watching a young child play among a large assortment of toys in a living room. The room is dim and crowded with furniture and playthings, while a pool of light falls on the child at the center. The scene suggests family life, parenting, childhood, domestic routines, and the uneven distribution of attention in a home.",
+    "themes": [
+      "parenting",
+      "childhood",
+      "family",
+      "domestic life",
+      "technology",
+      "play"
+    ]
+  },
+  {
+    "id": "cover-08",
+    "image": "covers/cover-08.jpg",
+    "date": "2026-08-10",
+    "artist": "",
+    "caption": "Deer in a luminous, overgrown urban landscape",
+    "description": "Several deer stand among trees and tall plants in a green, shadowy urban landscape. A huge rounded modern structure glows behind them, with buildings visible through the foliage. The image juxtaposes wildlife and dense vegetation with monumental city architecture, evoking urban nature and the relationship between built and natural environments.",
+    "themes": [
+      "urban nature",
+      "wildlife",
+      "architecture",
+      "environment",
+      "city"
+    ]
+  },
+  {
+    "id": "cover-09",
+    "image": "covers/cover-09.jpg",
+    "date": "2025-06-30",
+    "artist": "",
+    "caption": "A geometric view of the Brooklyn Bridge",
+    "description": "A highly saturated, geometric illustration looks down the length of a bridge, with repeating structural lines converging toward the center. Bold red, orange, blue, purple, and white shapes create a sense of depth, movement, and visual intensity. The composition emphasizes architecture, infrastructure, perspective, and the graphic energy of a city landmark.",
+    "themes": [
+      "architecture",
+      "infrastructure",
+      "New York City",
+      "perspective",
+      "geometry"
+    ]
+  },
+  {
+    "id": "cover-10",
+    "image": "covers/cover-10.jpg",
+    "date": "2026-05-04",
+    "artist": "",
+    "caption": "People exercising in a city park",
+    "description": "In a city park, people stretch, exercise, and move beneath trees and in front of a distant skyline. A very large figure’s legs and feet dominate the foreground, while smaller people occupy the park below. The exaggerated scale creates a playful contrast between bodies, public space, and the ordinary activities of urban life.",
+    "themes": [
+      "public space",
+      "exercise",
+      "urban life",
+      "scale",
+      "community"
+    ]
+  },
+  {
+    "id": "cover-11",
+    "image": "covers/cover-11.jpg",
+    "date": "2025-11-17",
+    "artist": "",
+    "caption": "A crowded subway car of New Yorkers",
+    "description": "A crowded subway car is filled with New Yorkers standing close together, many looking in different directions or absorbed in their own thoughts. Visible details include headphones, hats, bags, a Yankees cap, and a heart motif on a shirt. The scene captures the variety of people sharing public transit and the mix of anonymity, proximity, and individual identity in a city.",
+    "themes": [
+      "public transit",
+      "New York City",
+      "crowds",
+      "anonymity",
+      "identity",
+      "urban life"
+    ]
+  },
+  {
+    "id": "cover-12",
+    "image": "covers/cover-12.jpg",
+    "date": "2018-05-28",
+    "artist": "",
+    "caption": "A woman diving into the water",
+    "description": "A woman seen from behind dives headfirst from a wooden dock into blue water. She holds a small bouquet behind her back, and the simple horizon and open sky leave much of the composition uncluttered. The image suggests leisure, release, summer, movement, and a quiet moment at the water’s edge.",
+    "themes": [
+      "summer",
+      "water",
+      "leisure",
+      "freedom",
+      "movement",
+      "solitude"
+    ]
+  }
+]
